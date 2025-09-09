@@ -1,0 +1,33 @@
+html{
+      background-image: url("backgroundthing.jpeg");
+        background-size: cover;
+}
+
+
+h1 {
+  color: red;
+  font-family: fantasy;
+    text-align: center;
+    background-color: black;
+}
+
+p {
+    font-size: 20px;
+    column-count: 3;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  background-color: rgba(173, 216, 230, 0.8);
+
+}
+
+.div1{
+
+    background-image: linear-gradient(to right, red, yellow);
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.div2{
+    
+    background-image: radial-gradient(circle, black, white);
+    width: 50%;
+    font-family: monospace
+}
